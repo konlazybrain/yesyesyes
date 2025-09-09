@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIT</title>
+  <meta name="description" content="Transform your emotional wellness with personalized therapy and mental health services. 1,000+ lives transformed, 95% client satisfaction. Licensed therapists ready to support your healing journey." />
+  <meta name="keywords" content="mental health, therapy, counseling, emotional wellness, licensed therapists, individual therapy, couples counseling, holistic healing" />
+  
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mental Health Services & Therapy | Serenity Haven Wellness" />
+  <meta property="og:description" content="Transform your emotional wellness with personalized therapy and mental health services. 1,000+ lives transformed, 95% client satisfaction." />
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Lato', Arial, sans-serif;
+      line-height: 1.6;
+      color: #333333;
+      background-color: #ffffff;
+    }
+    
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    .container {
+      width: 100%;
+      max-width: 1244px;
+      margin: 0 auto;
+      padding-left: 16px;
+      padding-right: 16px;
+      border-radius: 5px;
+    }
+    
+    .section {
+      padding: 0;
+      border-radius: 5px;
+    }
+    
+    .section-alt {
+      background-color: #f9fbfb;
+      padding:0;
+    }
+    
+    .header {
+      padding: 30px 0;
+      position: sticky;
+      top: 0;
+      background-color: #ffffff;
+      z-index: 100;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      max-width: 1244px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .logo img {
+      width: 44px;
+      height: 44px;
+    }
+    
+    .logo-text {
+      font-size: 18px;
+      font-family: 'Raleway', Arial, sans-serif;
+      font-weight: 700;
+      line-height: 20px;
+      color: #333333;
+    }
+    
+    .nav-menu {
+      display: none;
+      gap: 32px;
+      align-items: center;
+    }
+    
+    .nav-item {
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 22px;
+      color: #394149;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    
+    .nav-item:hover {
+      color: #629d8c;
+    }
+    
+    .contact-btn {
+      background-color: #ffbe99;
+      color: #ffffff;
+      padding: 8px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 20px;
+      box-shadow: 0px 2px 4px rgba(33, 150, 243, 0.2);
+      transition: all 0.3s ease;
+    }
+    
+    .contact-btn:hover {
+      background-color: #ff9966;
+      transform: translateY(-2px);
+    }
+    
+    .hamburger {
+      display: block;
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    .hero {
+      padding: 60px 0;
+    }
+    
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+    }
+    
+    .hero-text {
+      flex: 1;
+      text-align: center;
+    }
+    
+    .hero-title {
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #333333;
+      margin-bottom: 30px;
+    }
+    
+    .hero-subtitle {
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: #4f4f4f;
+      margin-bottom: 40px;
+    }
+    
+    .hero-btn {
+      background-color: #629d8c;
+      color: #ffffff;
+      padding: 16px 34px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 22px;
+      box-shadow: 0px 2px 4px rgba(33, 150, 243, 0.2);
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+    
+    .hero-btn:hover {
+      background-color: #4a7c69;
+      transform: translateY(-2px);
+    }
+    
+    .hero-images {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      width: 100%;
+      max-width: 400px;
+    }
+    
+    .hero-image-card {
+      border-radius: 24px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 200px;
+    }
+    
+    .hero-image-card.bg-green {
+      background-color: #a4c6bc;
+    }
+    
+    .hero-image-card.bg-peach {
+      background-color: #ffdac4;
+    }
+    
+    .hero-image-card.bg-orange {
+      background-color: #ffcaaa;
+    }
+    
+    .hero-image-card.bg-teal {
+      background-color: #629d8c;
+    }
+    
+    .hero-image-card img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+    
+    .stats {
+      background-color: #D1E5F4;
+      padding: 60px 0;
+      font-size: x-large;
+      text-align: center;
+    }
+    
+    .stats-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      text-align: center;
+      font-size: x-large;
+    }
+
+    
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    
+    .section-tag {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 17px;
+      color: #333333;
+      font-size: xx-large;
+      margin-bottom: 8px;
+    }
+    
+    .section-title {
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.2;
+      color: #333333;
+      margin-bottom: 20px;
+    }
+    
+    .section-description {
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 1.4;
+      color: #4f4f4f;
+      max-width: 600px;
+      margin: 0 auto;
+      float: left;
+    }
+    
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    
+    .service-card {
+      background-color: #8080ff;
+      border-radius: 24px;
+      padding: 40px 24px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .service-card.bg-green {
+      background-color: #8080ff;
+    }
+    
+    .service-card.bg-peach {
+      background-color: #8080ff;
+    }
+  
+    
+    .service-title {
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.2;
+      color: #333333;
+      margin-bottom: 20px;
+    }
+    
+    .service-btn {
+      background-color: #ffffff;
+      color: #629d8c;
+      border: 1px solid #629d8c;
+      padding: 8px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 20px;
+      box-shadow: 0px 2px 4px rgba(33, 150, 243, 0.2);
+      transition: all 0.3s ease;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+    
+    .service-btn:hover {
+      background-color: #60104a;
+      color: #ffffff;
+    }
+    
+    .service-image {
+      width: 100px;
+      height: auto;
+      margin: 0 auto;
+    }
+    
+    .about {
+      background-color: #238484;
+      padding: 10px ;
+      margin-bottom: 100px;
+    }
+    
+    .about-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+    }
+    
+    .about-text {
+      flex: 1;
+      text-align: center;
+    }
+    
+    .about-image {
+      flex: 1;
+      border-radius: 24px;
+      overflow: hidden;
+      max-width: 400px;
+    }
+    
+    .features {
+      padding: 0px;
+      background-color: #807fff;
+      height: 480px;
+    }
+    
+    .features-content {
+      display: flex;
+      flex-direction: column;
+      gap: 60px;
+    }
+    
+    .features-header {
+      text-align: left;
+    }
+    
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+    
+    .feature-item {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .feature-icon {
+      width: 40px;
+      height: 40px;
+    }
+    
+    .feature-title {
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.2;
+      color: #333333;
+    }
+    
+    .feature-description {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.4;
+      color: #480808;
+    }
+    
+    .therapy {
+      background-color: #f9fbfb;
+      padding: 80px 0;
+    }
+    
+    .therapy-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+    }
+    
+    .therapy-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      width: 100%;
+    }
+    
+    .therapy-item {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .therapy-title {
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.2;
+      color: #333333;
+    }
+    
+    .therapy-description {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.4;
+      color: #4f4f4f;
+    }
+    
+    .therapy-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #629d8c;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    
+    .therapy-link:hover {
+      color: #4a7c69;
+    }
+    
+    .therapy-image {
+      background-color: #a4c6bc;
+      border-radius: 24px;
+      padding: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 200px;
+    }
+    
+    .team {
+      padding: 80px 0;
+    }
+    
+    .team-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+    
+    .team-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+    }
+    
+    .team-member {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      text-align: center;
+    }
+    
+    .member-image-container {
+      width: 200px;
+      height: 200px;
+      border-radius: 100px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .member-image-container.bg-green {
+      background-color: #bfd7d0;
+    }
+    
+    .member-image-container.bg-peach {
+      background-color: #ffe5d5;
+    }
+    
+    .member-image-container.bg-teal {
+      background-color: #a4c6bc;
+    }
+    
+    .member-image-container.bg-orange {
+      background-color: #ffdac4;
+    }
+    
+    .member-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 100px;
+    }
+    
+    .member-name {
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.2;
+      color: #333333;
+    }
+    
+    .member-title {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #4f4f4f;
+    }
+    
+    .member-social {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    
+    .social-icon {
+      width: 32px;
+      height: 32px;
+      background-color: #333333;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.3s ease;
+    }
+    
+    .social-icon:hover {
+      background-color: #629d8c;
+    }
+    
+    .social-icon img {
+      width: 16px;
+      height: 16px;
+    }
+    
+    .testimonials {
+      background-color: #f9fbfb;
+      padding: 80px 0;
+    }
+    
+    .testimonial-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+      text-align: center;
+    }
+    
+    .play-button {
+      width: 80px;
+      height: 80px;
+      background-color: #629d8c;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    
+    .play-button:hover {
+      transform: scale(1.1);
+    }
+    
+    .rating {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 20px;
+    }
+    
+    .star {
+      width: 20px;
+      height: 20px;
+      background-color: #ffd700;
+      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    }
+    
+    .testimonial-text {
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: #4f4f4f;
+      margin-bottom: 40px;
+      max-width: 600px;
+    }
+    
+    .testimonial-author {
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.2;
+      color: #333333;
+    }
+    
+    .testimonial-role {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #333333;
+    }
+    
+    .cta {
+      padding: 80px 0;
+    }
+    
+    .cta-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+      text-align: center;
+    }
+    
+    .cta-title {
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: #333333;
+    }
+    
+    .cta-description {
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.4;
+      color: #4f4f4f;
+      max-width: 600px;
+    }
+    
+    .cta-btn {
+      background-color: #629d8c;
+      color: #f2f2f2;
+      padding: 16px 34px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 22px;
+      box-shadow: 0px 2px 4px rgba(33, 150, 243, 0.2);
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+    
+    .cta-btn:hover {
+      background-color: #4a7c69;
+      transform: translateY(-2px);
+    }
+    
+    .footer {
+      background-color: #629d8c;
+      color: #ffffff;
+      padding: 80px 0;
+    }
+    
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    
+    .footer-main {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    
+    .footer-brand {
+      flex: 1;
+    }
+    
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+    
+    .footer-logo img {
+      width: 44px;
+      height: 44px;
+    }
+    
+    .footer-logo-text {
+      font-size: 18px;
+      font-family: 'Raleway', Arial, sans-serif;
+      font-weight: 700;
+      line-height: 20px;
+      color: #ffffff;
+    }
+    
+    .footer-description {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.5;
+      color: #ffffff;
+      margin-bottom: 40px;
+    }
+    
+    .footer-social {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    
+    .footer-social img {
+      width: 24px;
+      height: 24px;
+      transition: opacity 0.3s ease;
+    }
+    
+    .footer-social img:hover {
+      opacity: 0.7;
+    }
+    
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    
+    .footer-column {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .footer-column-title {
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 22px;
+      color: #ffffff;
+    }
+    
+    .footer-link {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 17px;
+      color: #ffffff;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    
+    .footer-link:hover {
+      color: #a4c6bc;
+    }
+    
+    button, .btn, a {
+      transition: all 0.3s ease-in-out;
+    }
+    
+    button:hover, .btn:hover {
+      transform: translateY(-2px);
+    }
+    
+    button:active, .btn:active {
+      transform: scale(0.95);
+    }
+    
+    @media (min-width: 640px) {
+      .container {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+      
+      .hero-title {
+        font-size: 48px;
+      }
+      
+      .hero-subtitle {
+        font-size: 24px;
+      }
+      
+      .section-title {
+        font-size: 40px;
+      }
+      
+      .stat-number {
+        font-size: 48px;
+      }
+      
+      .stats-content {
+        flex-direction: row;
+        justify-content: space-around;
+      }
+      
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .therapy-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    
+    @media (min-width: 768px) {
+      .container {
+        padding-left: 32px;
+        padding-right: 32px;
+      }
+      
+      .hero-content {
+        flex-direction: row;
+        align-items: center;
+      }
+      
+      .hero-text {
+        text-align: left;
+      }
+      
+      .hero-images {
+        max-width: 500px;
+      }
+      
+      .about-content {
+        flex-direction: row;
+        align-items: center;
+      }
+      
+      .about-text {
+        text-align: left;
+      }
+      
+      .therapy-content {
+        flex-direction: row;
+        align-items: flex-start;
+      }
+      
+      .testimonial-content {
+        flex-direction: row;
+        align-items: center;
+        text-align: left;
+      }
+      
+      .cta-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+      }
+      
+      .footer-main {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+      
+      .footer-links {
+        flex-direction: row;
+        gap: 60px;
+      }
+    }
+    
+    @media (min-width: 1024px) {
+      .hamburger {
+        display: none;
+      }
+      
+      .nav-menu {
+        display: flex;
+      }
+      
+      .hero-title {
+        font-size: 64px;
+      }
+      
+      .hero-subtitle {
+        font-size: 30px;
+      }
+      
+      .section-title {
+        font-size: 48px;
+      }
+      
+      .stat-number {
+        font-size: 64px;
+      }
+      
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      
+      .team-row {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      
+      .cta-title {
+        font-size: 64px;
+      }
+      
+      .cta-description {
+        font-size: 24px;
+      }
+    }
+    
+    @media (min-width: 1280px) {
+      .section {
+        padding: 120px 0;
+        border-radius: 5px;
+      }
+      
+      .section-alt {
+        padding: 120px 0;
+      }
+      .wish{
+        font-size: 50px;
+        text-align: center;
+        font-style: italic;
+      }
+    }
+  </style>
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fabhisheks5141back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">
+        <img src="https://uploads.sarvgyan.com/2014/02/Army-Institute-of-Technology-Pune.jpg" alt="" />
+        <div class="logo-text">ARMY INSTITUTE OF TECHNOLOGY<br />MENTAL WELL-BEING</div>
+      </div>
+      
+      <nav class="nav-menu" role="navigation">
+        <a href="#HOME" class="nav-item" role="menuitem">HOME</a>
+        <a href="#BROCHURE" class="nav-item" role="menuitem">BROCHURE</a>
+        <a href="#ACADEMICS" class="nav-item" role="menuitem">ACADEMICS</a>
+        <a href="#APPLICATIONS" class="nav-item" role="menuitem">APPLICATIONS</a>
+      </nav>
+      
+    </div>
+  </header>
+  <h1 class="wish">WELCOME TO OUR SITE !!</h1>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 class="hero-title">INTRODUCING TO OUR FINEST TEAM MEMBERS.</h1>
+            <p class="hero-subtitle">We believe in creating a safe, supportive space for our college students.</p>
+            <a href="#appointments" class="hero-btn">view members</a>
+          </div>
+          
+          <div class="hero-images">
+            <div class="hero-image-card bg-green">
+              <img src="https://thvnext.bing.com/th/id/OIP.3L5bnzUxGx42W27T-0gdWQHaHa?w=173&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" alt="nothing" />
+            </div>
+            <div class="hero-image-card bg-peach">
+              <img src="https://thvnext.bing.com/th/id/OIP.3L5bnzUxGx42W27T-0gdWQHaHa?w=173&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" alt="nothing" />
+            </div>
+            <div class="hero-image-card bg-orange">
+              <img src="https://thvnext.bing.com/th/id/OIP.3L5bnzUxGx42W27T-0gdWQHaHa?w=173&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" alt="nothing" />
+            </div>
+            <div class="hero-image-card bg-teal">
+              <img src="https://thvnext.bing.com/th/id/OIP.3L5bnzUxGx42W27T-0gdWQHaHa?w=173&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" alt="nothing" />
+    </section>
+
+    <section class="stats section-alt">
+      <div class="container">
+            <div class="stat-label">Our team consists of highly intellectual people who will 24*7 try to deal with your problems and give you the best solution to your problems.
+             We will not only work on the front end but our team working in the back end will also try to give you the best possible outcomes depending on your queries.
+            This website is not just for personal problems but for your academic doubts as well. It gives you the feature to directly approach to 
+            the seniors. For more information you check the website.
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag" style="font-size: x-large;">What people desire we offer !</div>
+          <br>
+          <h2 class="section-title">Explore the Comprehensive features of our Website</h2>
+        </div>
+        
+        <div class="services-grid">
+          <article class="service-card">
+            <h3 class="service-title">POMODORO TECHNIQUE</h3>
+            <a href="http://127.0.0.1:5500/pomodoro.html" target="_blank" class="service-btn">Read More</a>
+            <img src="https://thvnext.bing.com/th/id/OIP.tquvwQVWsGm--eazZ3M6-wHaEJ?w=327&h=183&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" alt="nothing" class="service-image" />
+          </article>
+          
+          <article class="service-card bg-green">
+            <h3 class="service-title">UPCOMING EVENTS</h3>
+            <a href="https://www.bing.com/search?q=WHAT%20ARE%20UPCOMING%20EVENTS%20IN%20AIT%20PUNE&qs=n&form=QBRE&sp=-1&lq=0&pq=what%20are%20upcoming%20events%20in%20ait%20pune&sc=17-36&sk=&cvid=33099CB1B167407A960A9B6488E09B5B" class="service-btn">Read More</a>
+            <img src="https://thvnext.bing.com/th/id/OIP.Uxm0Mnn6pVx8FLDwmJ77OwHaE8?w=263&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" alt="nothing" class="service-image" />
+          </article>
+          
+          <article class="service-card bg-peach">
+            <h3 class="service-title"> UNFILTERED</h3>
+            <a href="https://www.bing.com/search?q=UGC%20RELATED%20INFORMATION&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=ugc%20related%20information&sc=0-23&sk=&cvid=66057ABD8A754304B6E4025CAE05717C" class="service-btn">Read More</a>
+            <img src="https://thvnext.bing.com/th/id/OIP.g230D8dA3Xh372cs9ItaigHaHL?w=189&h=184&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" alt="NOTHING" class="service-image" />
+          </article>
+          <article class="service-card bg-peach">
+            <h3 class="service-title">UGC RELATED INFORMATION</h3>
+            <a href="https://www.bing.com/search?q=ugc+related+information&form=ANNTH1&refig=68c02e8f9daa40a3aa5177c89dabcef4&pc=U531&pqlth=11&assgl=23&sgcn=ugc+related+information&sgtpv=HS&smvpcn=0&swbcn=5&sctcn=0&cvid=68c02e8f9daa40a3aa5177c89dabcef4&kpratsg=1&hsmssg=0" class="service-btn">Read More</a>
+            <img src="data:image/webp;base64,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" alt="NOTHING" class="service-image" />
+          </article>
+          </article>
+          <article class="service-card">
+            <h3 class="service-title">DOUBT SOLVING AND DISCUSSIONS</h3>
+            <a href="#" class="service-btn">Read More</a>
+            <img src="https://thvnext.bing.com/th?q=Doubt+Solving+Session+Icon&w=120&h=120&c=1&rs=1&qlt=70&r=0&o=7&cb=1&dpr=1.3&pid=InlineBlock&rm=3&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247" alt="nothing" class="service-image" />
+          </article>
+          
+          <article class="service-card">
+            <h3 class="service-title">MOTIVATIONAL AND CHALLENGING TASKS</h3>
+            <a href="https://www.bing.com/search?q=MOTIVATIONAL%20AND%20CHALLENGING%20TASKS&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=motivational%20and%20challenging%20tasks&sc=12-34&sk=&cvid=BCDFE3FB69D14E8E841E5FB3F02C1BB9" class="service-btn">Read More</a>
+            <img src="https://thvnext.bing.com/th/id/OIP.K7vlhrpheLjWbQ0OTvbpMwHaHa?w=152&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" alt="nothing" class="service-image" />
+          </article>
+    </section>
+
+    <section class="about section-alt" id="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2 class="section-title">HIGHLIGHTS OF THIS WEBSITE</h2>
+            <p class="section-description">This Website mainly focuses on the issues faced by the students. Who so ever is facing the issue that could be anything small to a big one
+              everything could be bring to the light of the council.It  can be sought out among each other. Main focus is the issue should not highlight UGC.
+              Which will help in improving and strengthening the bonds between seniors and juniors.
+            </p>
+          </div>
+          <div class="about-image">
+            <img src="https://thvnext.bing.com/th/id/OIP.LM7EllHrmRUGfZdBUu3h_QHaEJ?w=292&h=180&c=7&r=0&o=5&cb=ucfimgc2&dpr=1.3&pid=1.7" alt="nothing" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section">
+      <div class="container">
+        <div class="features-content">
+          <div class="features-header">
+            <div class="section-tag">YOU CAN CONNECT US WITH</div>
+            <br>
+            <br>
+            <p class="section-description">
+              WHATSAPP
+              <img src="https://thvnext.bing.com/th/id/OIP.kK6IKSaln__Uqa0jR9orUwHaFQ?w=193&h=180&c=7&r=0&o=5&cb=ucfimgc2&dpr=1.3&pid=1.7" style="width: 50px;" alt="nothing">
+
+            </p>
+            <br>
+            <br>
+            <br>
+            <br>
+            <p class="section-description">
+              FACEBOOK
+              <img src="https://thvnext.bing.com/th?q=Facebook+New+Logo&w=120&h=120&c=1&rs=1&qlt=70&r=0&o=7&cb=1&dpr=1.3&pid=InlineBlock&rm=3&mkt=en-IN&cc=IN&setlang=en&adlt=moderate&t=1&mw=247" style="width: 50px;" alt="">
+            </p>
+            <br>
+            <br>
+            <br>
+            <br>
+            <p class="section-description">
+              INSTAGRAM
+              <img src="https://thvnext.bing.com/th/id/OIP.Go2CQNhF_49tkKcpEl_sHQHaHZ?w=210&h=209&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" style="width: 45px;" alt="">
+
+            </p>
+            <p class="section-description">
+
+            </p>
+          </div>
+          
+          
